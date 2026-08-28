@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-primary: #4a7c59;
+    --color-primary-container: #78a886;
+    --color-primary-fixed: #c8e8d0;
+    --color-primary-fixed-dim: #8ecf9e;
+    --color-on-primary: #ffffff;
+    --color-on-primary-container: #d8f0de;
+    --color-on-primary-fixed-variant: #2a6038;
+    
+    --color-secondary: #6b6358;
+    --color-secondary-container: #f0e8db;
+    --color-on-secondary-container: #5e5548;
+
+    --color-tertiary: #705c30;
+    --color-tertiary-container: #c4a66a;
+    --color-tertiary-fixed: #f8e0a8;
+    --color-on-tertiary-container: #554020;
+
+    --color-background: #faf6f0;
+    --color-surface: #faf6f0;
+    --color-surface-bright: #faf6f0;
+    --color-surface-container-lowest: #ffffff;
+    --color-surface-container-low: #f5f1ea;
+    --color-surface-container: #f0ece4;
+    --color-surface-container-high: #eae6de;
+    --color-surface-container-highest: #e4e0d8;
+    
+    --color-on-surface: #2e3230;
+    --color-on-surface-variant: #4a4e4a;
+    --color-outline: #74796e;
+    --color-outline-variant: #c4c8bc;
+
+    --color-error: #b83230;
+    --color-error-container: #ffdad8;
+    --color-on-error: #ffffff;
+    --color-on-error-container: #690005;
+  }
+
+  body {
+    font-family: 'Nunito Sans', system-ui, -apple-system, sans-serif;
+    background-color: var(--color-background);
+    color: var(--color-on-surface);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6, .font-headline {
+    font-family: 'Literata', Georgia, serif;
+  }
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  vertical-align: middle;
+}
+
+.material-symbols-outlined.fill,
+.icon-fill {
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Custom organic scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #d4ccbf;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: #74796e;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.shadow-organic {
+  box-shadow: 0 4px 20px rgba(46, 50, 48, 0.06);
+}
+
+.shadow-organic-lg {
+  box-shadow: 0 8px 30px rgba(46, 50, 48, 0.08);
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 16px);
+}
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 16px);
+}
+
+@keyframes scanline {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100%); }
+}
+
+.scan-line {
+  animation: scanline 2.5s linear infinite;
+}

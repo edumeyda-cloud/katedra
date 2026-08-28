@@ -1,0 +1,6 @@
+{
+  "name": "Katedra",
+  "description": "Plataforma integral de gestión escolar, asistencia digital con QR, semáforo de riesgo, expedientes estudiantiles y comunicación educativa institucional con diseño orgánico Terra.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
